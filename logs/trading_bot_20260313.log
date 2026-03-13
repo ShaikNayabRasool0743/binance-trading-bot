@@ -1,0 +1,12 @@
+2026-03-13 21:42:33 | INFO     | trading_bot.orders | Preparing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-13 21:42:33 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001
+2026-03-13 21:42:34 | ERROR    | trading_bot.orders | MARKET order failed: Binance API Error -1021: Timestamp for this request is outside of the recvWindow.
+2026-03-13 22:16:36 | INFO     | trading_bot.orders | Preparing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2026-03-13 22:16:36 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-13 22:16:36 | ERROR    | trading_bot.orders | MARKET order failed: Binance API Error -4164: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-13 22:17:17 | INFO     | trading_bot.orders | Preparing MARKET order | symbol=BTCUSDT side=BUY qty=0.002
+2026-03-13 22:17:17 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-03-13 22:17:17 | INFO     | trading_bot.client | Order placed: orderId=12791573594 status=NEW
+2026-03-13 22:17:51 | INFO     | trading_bot.orders | Preparing LIMIT order | symbol=BTCUSDT side=SELL qty=0.002 price=90000.0 tif=GTC
+2026-03-13 22:17:51 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 90000.0, 'timeInForce': 'GTC'}
+2026-03-13 22:17:52 | INFO     | trading_bot.client | Order placed: orderId=12791582394 status=NEW
